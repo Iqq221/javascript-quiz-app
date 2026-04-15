@@ -1,0 +1,12 @@
+{
+  "name": "javascript-quiz-app",
+  "version": "1.0.0",
+  "description": "This is a simple quiz application built using HTML, CSS, and JavaScript.\r It displays multiple-choice questions, tracks score, and includes a timer for each question.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
